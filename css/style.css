@@ -1,0 +1,218 @@
+/* ALL */
+
+.oldenburg-regular {
+    font-family: "Oldenburg", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* HEADER */
+header {
+    background-image: url(../images/header.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+    height: 300px;
+    margin: 0;
+
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+}
+
+header h1 {
+    color: white;
+    padding: 10px 20px;
+    align-items: flex-end;
+    justify-content: flex-start;
+    font-family: "Oldenburg", serif;
+}
+
+h2 {
+    font-family: "Oldenburg", serif;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/* NAV */
+
+nav {
+    margin: 0;
+    position: fixed;
+    padding: 0;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    z-index: 1000;
+    background: #8b8b8b7a;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    padding: 10px;
+    z-index: 1000;
+}
+
+nav a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 100;
+    font-size: 1.6em;
+    font-family: "Oldenburg", serif;
+}
+
+nav a:hover {
+    color: #000;
+}
+
+/* STRUCTURE */
+main {
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* GALERIE */
+div.gallerie {
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-around;
+    padding: 10px;
+}
+
+div.gallerie figure {
+    display: flex;
+
+    flex-shrink: 1;
+    overflow: hidden;
+    justify-content: center;
+}
+
+div.gallerie figure img {
+    /* L'image doit remplir 100% de la largeur ET de la hauteur du parent */
+    width: auto;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.5);
+
+}
+
+/* SERVICES */
+section#s-services .colone {
+    width: 100%;
+    padding: 2em;
+    height: auto;
+    column-count: 3;
+    column-gap: 2em;
+    text-align: justify;
+    text-justify: newspaper;
+    overflow-wrap: break-word;
+}
+
+/* CONTACT */
+section#contact {
+    padding: 20px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+section#contact h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+section#contact form {
+    display: flex;
+    flex-direction: column;
+}
+
+section#contact label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+section#contact input,
+section#contact textarea {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+section#contact textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+section#contact button {
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+section#contact button:hover {
+    background-color: #555;
+}
+
+/* FOOTER */
+footer {
+    background-color: #0f0f0fd7;
+    color: #fff;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+section#reseaux {
+    width: 33%;
+    display: flex;
+    flex-direction: row;
+
+    align-items: center;
+    margin-top: 10px;
+}
+
+section#reseaux ul {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+    justify-content: space-around;
+}
+
+section#reseaux ul li a img {
+    width: 50px;
+    height: 50px;
+}
+
+/* BACK TO TOP */
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+
+.back-to-top img {
+    width: 30px;
+    height: 30px;
+}

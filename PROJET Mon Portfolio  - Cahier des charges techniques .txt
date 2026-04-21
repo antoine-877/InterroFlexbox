@@ -1,0 +1,23 @@
+PROJET "Mon Portfolio"  
+
+Brief du projet
+=======================================================
+Vous réalisez le site Onepage d'une société d'identité visuelle qui réalise des projets graphiques pour ses clients. Le site propose actuellement 3 sections : Folio, Logos et Nos services (une rubrique "Contact" sera ajoutée plus tard).
+Votre page sera hébergée sur un espace d'hébergement personnel et vous lui ajouterez la favicône prévue dans le dossier "images" fournis.
+
+
+Cahier des charges techniques
+========================================================
+
+- Le menu de navigation ET la flèche en bas à droite sont fixés à l'écran lorsqu'on scrolle. 
+  Ce menu permet d'atteindre les sections Folio, Logos et Nos services au sein de la page / le fond de ce menu est partiellement transparent
+
+- L'image du header s'adapte de manière à couvrir la zone définie (taille au choix), quitte à être rognée si nécessaire
+
+- Créez une galerie harmonieuse pour la section FOLIO et LOGOS (les techniques peuvent être identiques) - les images seront adaptatives 
+ 
+- Le texte "Nos services" est découpé en 3 colonnes - la disposition reste sur 3 colonnes quelle que soit la largeur de l'écran MAIS la largeur des colonnes diminue ou augmente
+
+- Le pied de page contient une navigation sociale (fictive), les icônes proviennent d'une icône font (au choix)
+
+
